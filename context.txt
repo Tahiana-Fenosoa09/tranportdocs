@@ -1,0 +1,42 @@
+                                                    **TRANPORT** 
+
+REGLE DE GESTION : 
+
+RG1: A Client identified with their first name and last name , phone number , their year of birth , their id card number and their 
+email and also a password and A state . A Client has to be 18 and more . 
+
+RG2: A Client can rent one or many Car , and new clients can have never rented a Car . 
+
+RG3: A Car is rented by many clients and A new bought can have never been rented . 
+
+RG4: A Car can be identified by its immatriculation number , its model , its brand , number of sits , color , the year it has been 
+used for the first time , and the year we bought the car and state . 
+
+RG5: A Rental is concerning only one Car and only one client . 
+
+RG6: A Rental can be identified by its date of begining , date of end , status , car kilometer number at begining , kilometer number at end .  
+
+RG7: A Driver can participate inside a Rental , a Driver can have never been inside a Rental . 
+
+RG8: A Driver has their driver liscence number , the year when they got the liscence , their year of experience in driving , their first and 
+last name , phone number and professional email and a state and a Password . 
+
+MCD : 
+
+CLIENT (id_client , first_name , last_name , phone_number , year_of_birth , national_card_number , email , password , status)
+CAR (id_car , immatriculation_number , car_model , car_brand , car_sits_number , car_color , year_of_first_usage , year_bought , state)
+RENTAL (id_rental , date_of_begining , date_of_end , status , car_kilometer_number_begining , car_kilometer_number_end)
+DRIVER (id_driver , liscence_number , year_liscence_obtention , year_experience , first_name , last_name , email , status , password)
+
+CLIENT(0,n) =(BEGINS)= (1,1)RENTAL
+CAR(0,n) =(INCLUDED)= (1,1)RENTAL
+DRIVER(0,n) =(PARTICIPATE)= (0,1)RENTAL 
+
+MLD : 
+
+CLIENT (id_client , first_name , last_name , phone_number , year_of_birth , national_card_number , email , password , status)RG2
+CAR (id_car , immatriculation_number , car_model , car_brand , car_sits_number , car_color , year_of_first_usage , year_bought , state)RG3
+RENTAL (id_rental , date_of_begining , date_of_end , status , car_kilometer_number_begining , car_kilometer_number_end ,#id_client , #id_car , #id_driver ) RG5 , RG7
+DRIVER (id_driver , liscence_number , year_liscence_obtention , year_experience , first_name , last_name , email , status , password)
+
+
