@@ -1,0 +1,2 @@
+/* ALL CARS */
+SELECT c.car_model , c.car_brand , c.car_sits_number , car_color , r.status FROM rental r JOIN car c ON c.id_car = r.id_car WHERE r.status = 'DONE';

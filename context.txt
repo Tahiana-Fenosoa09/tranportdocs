@@ -35,8 +35,6 @@ DRIVER(0,n) =(PARTICIPATE)= (0,1)RENTAL
 MLD : 
 
 CLIENT (id_client , first_name , last_name , phone_number , year_of_birth , national_card_number , email , password , status)RG2
-CAR (id_car , immatriculation_number , car_model , car_brand , car_sits_number , car_color , year_of_first_usage , year_bought , state)RG3
+CAR (id_car , immatriculation_number , car_model , car_brand , car_sits_number , car_color , car_description ,year_of_first_usage , year_bought , state)RG3
 RENTAL (id_rental , date_of_begining , date_of_end , status , car_kilometer_number_begining , car_kilometer_number_end ,#id_client , #id_car , #id_driver ) RG5 , RG7
 DRIVER (id_driver , liscence_number , year_liscence_obtention , year_experience , first_name , last_name , email , status , password)
-
-

@@ -36,6 +36,7 @@ CREATE TABLE car (
     car_brand VARCHAR(200) NOT NULL , 
     car_sits_number INT NOT NULL , 
     car_color VARCHAR(100) NOT NULL , 
+    car_description VARCHAR(100) NOT NULL, 
     year_of_first_usage DATE NOT NULL , 
     year_bought DATE NOT NULL , 
     state state NOT NULL ,

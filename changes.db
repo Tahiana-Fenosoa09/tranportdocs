@@ -1,0 +1,12 @@
+/* table car */
+
+BEGIN; 
+
+ALTER TABLE car ADD COLUMN car_description VARCHAR(100);
+
+UPDATE car
+SET car_description = 'New brand car, good for long trips';
+
+ALTER TABLE car ALTER COLUMN car_description SET NOT NULL ; 
+
+COMMIT;
